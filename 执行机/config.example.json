@@ -1,0 +1,21 @@
+{
+  "machines": [
+    { "name": "1号机", "dir": "C:\\拼豆\\1号机\\东东智能拼豆1021_2003_纯净版" },
+    { "name": "2号机", "dir": "C:\\拼豆\\2号机\\东东智能拼豆1021_2003_纯净版" },
+    { "name": "3号机", "dir": "C:\\拼豆\\3号机\\东东智能拼豆1021_2003_纯净版" }
+  ],
+  "work_dir": "C:\\pindou-auto\\work",
+  "packer": {
+    "board_size": 104,
+    "gap": 3,
+    "allow_rotate": 1,
+    "mirror_x": 1,
+    "color_adjacent": 1,
+    "pack_strategy": "bestfit",
+    "color_sort_mode": "first_most_then_code",
+    "route_opt": "nearest_2opt"
+  },
+  "solo_min_fill": 0.8,
+  "max_tiles_per_run": 400,
+  "packer_timeout_sec": 900
+}
